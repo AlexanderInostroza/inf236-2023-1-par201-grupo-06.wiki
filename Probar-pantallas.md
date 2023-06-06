@@ -4,5 +4,6 @@ En la pantalla de la ficha se encuentran distintas celdas para llenar la ficha d
 Para probar esta pantalla, será necesario implementar otra que permita ver las fichas de los pacientes registrados.
 
 Se modifico la ficha según indicaciones dadas, lo cual ayuda a la [Historia de usuario 3](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/issues/3), esta Historia de usuario tiene como actor a los Tens.
-![imagen](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/assets/104100111/098a5bd6-ec27-4fde-b7f6-9efa150d0881)
+![imagen](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/assets/104100111/c7919735-32c5-4ee6-97ae-688ce65c893c)
+
 
