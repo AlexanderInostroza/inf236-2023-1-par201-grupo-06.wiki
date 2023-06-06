@@ -1,0 +1,5 @@
+- Enfermeros
+- Tens
+- Auxiliares
+- Médicos
+- Pacientes
