@@ -7,3 +7,4 @@ Pagina de inicio de nuestra wiki
 * [Diagramas de secuencia](Diagramas-de-secuencia-de-HU)
 * [Evidencia de progreso](Evidencia-progreso)
 * [Probar pantallas](Probar-pantallas)
+* [Resultado proyecto](Resultado-proyecto)
