@@ -1,3 +1,3 @@
-El resultado del proyecto fue un éxito intermedio, esto debido a que faltaron varios detalles que pidió el cliente como el anotar que usuario fue el que hizo las modificaciones de las fichas clínicas, también nos faltó una opción para modificar la ficha, el formato de la ficha acepta cualquier tipo de dato osea en fecha puede aceptar texto por ejemplo, entre otras cosas.
+El resultado del proyecto fue un éxito parcial, debido a que hubo varios detalles que no se cumplieron según las solicitudes del cliente. Por ejemplo, no se registró qué usuario realizó las modificaciones en las fichas clínicas y no se incluyó una opción para modificar las fichas. Además, el formato de las fichas acepta cualquier tipo de dato, lo que significa que puede aceptar texto en lugar de fechas, entre otros problemas.
 
-El motivo del resultado del proyecto fue falta de tiempo ya que el proyecto se empezó tarde y también que se estaba ocupando un lenguaje de programación nuevo.
+El motivo de estos resultados se debe principalmente a la falta de tiempo, ya que el proyecto se inició tarde. Además, el uso de un lenguaje de programación nuevo también influyó en los contratiempos encontrados.
