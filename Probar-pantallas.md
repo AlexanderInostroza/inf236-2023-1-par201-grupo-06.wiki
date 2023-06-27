@@ -10,5 +10,5 @@ Se agregó un login para identificar los usuarios que interactúan con la págin
 ![imagen](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/assets/104100111/1fb91d41-1856-42be-a7e4-ba20bcf80718)
 
 También se hizo un buscador de Pacientes en el cual se buscan todas las fichas clínicas del paciente, esta pantalla toma como referencia la [Historia de usuario 2](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/issues/2) la cual tiene como actor al médico.
-![imagen](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/assets/104100111/6e0ddb9e-261c-42bc-9c56-53f6cad3cf5d)
+![imagen](https://github.com/AlexanderInostroza/inf236-2023-1-par201-grupo-06/assets/104100111/0aee3d48-5187-479b-a7a7-929291003c03)
 
