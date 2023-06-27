@@ -1,0 +1,3 @@
+El resultado del proyecto fue un éxito intermedio, esto debido a que faltaron varios detalles que pidió el cliente como el anotar que usuario fue el que hizo las modificaciones de las fichas clínicas, también nos faltó una opción para modificar la ficha, el formato de la ficha acepta cualquier tipo de dato osea en fecha puede aceptar texto por ejemplo, entre otras cosas.
+
+El motivo del resultado del proyecto fue falta de tiempo ya que el proyecto se empezó tarde y también que se estaba ocupando un lenguaje de programación nuevo.
